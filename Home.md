@@ -1,0 +1,1 @@
+Tilavarausjärjestelmä Django-projektina.
