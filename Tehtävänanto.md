@@ -1,9 +1,3 @@
-# Projektin tavoite 
-
-Projektin tavoitteena on tehdä Rasekolle immersiohuoneen tilavarausjärjestelmä Django-projektina. Huoneessa on mahdollista uppoutua virtuaalitodellisuuteen ilman monen hankalaksi kokemia virtuaalilaseja tilassa seinillä olevien virtuaalielementtien avulla.
-Aluksi on olemassa yksi varattava tila. Järjestelmää suunniteltaessa on huomioitava, että tulevaisuudessa tiloja voi olla useampia.
-Järjestelmän käyttäjiä tulevat olemaan Rasekon opiskelijat, opettajat ja hallinnolliset toimijat. Käyttäjien on oltava rekisteröityneitä. Eri käyttäjäryhmille annetaan erilaiset käyttöoikeudet järjestelmään.
-
 # Tehtävä
 
 Tee suunnitelma Django-projektista tilavarausjärjestelmälle, joka mahdollistaa tilojen varaamisen opiskelijoille. Järjestelmää tulisi suunnitella laajennettavaksi niin, että tulevaisuudessa siihen voidaan lisätä muitakin tiloja ja resursseja.
