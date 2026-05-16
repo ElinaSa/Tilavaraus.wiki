@@ -19,3 +19,9 @@
 ## Varausten näkyminen
 
 <img width="1073" height="767" alt="image" src="https://github.com/user-attachments/assets/182204f0-4f73-4f1e-9387-ac788462f56f" />
+
+## Varauksen muokkaaminen
+
+<img width="816" height="535" alt="image" src="https://github.com/user-attachments/assets/1800e83b-8711-4bbd-882c-175ff559c1b4" />
+
+
