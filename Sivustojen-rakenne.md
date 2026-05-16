@@ -50,9 +50,25 @@ http://127.0.0.1:8000/admin
 
 <img width="712" height="422" alt="image" src="https://github.com/user-attachments/assets/96cece0e-0b85-4bbd-92fd-dd40ec56e5e7" />
 
-<img width="1160" height="136" alt="image" src="https://github.com/user-attachments/assets/ac541ee7-ebd7-49de-b778-9494a8aea716" />
+
+
+<img width="1451" height="93" alt="image" src="https://github.com/user-attachments/assets/2f7b921f-5cec-4037-807f-7ae113125b04" />
 
 <img width="1532" height="112" alt="image" src="https://github.com/user-attachments/assets/1cee23c6-0433-4fe5-b661-8d7db8eea3b1" />
 
 <img width="1546" height="228" alt="image" src="https://github.com/user-attachments/assets/d9854d72-aadf-423e-8d6e-e6a0e7cdb91a" />
+
+
+# Käyttäjän luominen
+
+<img width="1438" height="686" alt="image" src="https://github.com/user-attachments/assets/928e0aa5-e990-4a22-bba6-e82c9bba13cf" />
+
+
+# Testiaineiston luodut käyttäjät
+
+<img width="1191" height="207" alt="image" src="https://github.com/user-attachments/assets/f913890d-d059-477c-8c73-569ab2da25da" />
+
+Milla ja Heikki ovat opiskelijoita, Ville on opettaja, Tellu hallintohenkilökuntaa ja elina on superuser.
+
+
 
