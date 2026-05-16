@@ -81,4 +81,4 @@ Milla ja Heikki ovat opiskelijoita, Ville on opettaja, Tellu hallintohenkilökun
 
 Varauksen muokkaus tai poisto
 
-<img width="1887" height="672" alt="image" src="https://github.com/user-attachments/assets/af661581-ff34-4f89-bee4-364eba0efb1a" />
+<img width="1119" height="642" alt="image" src="https://github.com/user-attachments/assets/60d14524-9adf-417d-b7ff-645ec07c4141" />
