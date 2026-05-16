@@ -1,6 +1,6 @@
 # Sivujen toiminnan testaus selaimessa
 
-Selaimen sivujen toiminta kuvattu reposition sivulla Sivustojen rakenne.
+Selaimen sivujen toiminta kuvattu repositorion sivulla Sivustojen rakenne.
 
 
 
