@@ -1,6 +1,8 @@
 # Sivujen toiminnan testaus selaimessa
 
-Selaimen sivujen toiminta kuvattu reposition sivulla 
+Selaimen sivujen toiminta kuvattu reposition sivulla Sivustojen rakenne.
+
+
 
 python manage.py check --deploy
 
