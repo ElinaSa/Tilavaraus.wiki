@@ -13,6 +13,8 @@ Opiskelija käyttää kehitysympäristöä
 - selvittää ohjelmistokomponenttikirjaston tarjoamat mahdollisuudet ja rajoitteet
 - käyttää ohjelmistokomponenttikirjaston tärkeimpiä toimintoja ja työkaluja
 - tuo kehittämisympäristöön ulkoisia komponentteja
+
+
 Opiskelija toteuttaa ohjelmiston ohjelmistokomponenttikirjastolla
 - suunnittelee, toteuttaa ja testaa ohjelmiston ohjelmistokomponenttikirjastoa käyttäen
 - julkaisee ohjelmiston asiakkaan ympäristöön
