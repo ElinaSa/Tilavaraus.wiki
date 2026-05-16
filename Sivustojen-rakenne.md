@@ -1,4 +1,4 @@
-# Käyttäjänä
+# Käyttäjä
 
  ## Sisäänkirjautuminen
 
@@ -25,18 +25,20 @@
 <img width="816" height="535" alt="image" src="https://github.com/user-attachments/assets/1800e83b-8711-4bbd-882c-175ff559c1b4" />
 
 
-## Admin
+# Admin
 
 Hallintajärjestelmä on Djangoon sisäänrakennettu ominaisuuus.
 
 http://127.0.0.1:8000/admin
 
-### Joko kirjautuneena varausjärjestelmään
+## Kirjautuminen
+
+Joko kirjautuneena varausjärjestelmään
 
 <img width="476" height="378" alt="image" src="https://github.com/user-attachments/assets/f9c0865a-6120-4197-bb6a-d1db40d58a11" />
 
 
-### Tai kirjautuminen suoraan admin-näkymässä 
+Tai kirjautuminen suoraan admin-näkymässä 
 
 <img width="1190" height="498" alt="image" src="https://github.com/user-attachments/assets/9ea94534-8399-4177-a1d1-fc2124863b23" />
 
@@ -46,7 +48,7 @@ http://127.0.0.1:8000/admin
 <img width="650" height="387" alt="image" src="https://github.com/user-attachments/assets/08a6467d-0eed-4bf9-b5e6-3afcc09033c9" />
 
 
-# Määritellyt käyttäjäryhmät ja oikeudet
+## Käyttäjäryhmien ja oikeuksien määrittäminen
 
 <img width="712" height="422" alt="image" src="https://github.com/user-attachments/assets/96cece0e-0b85-4bbd-92fd-dd40ec56e5e7" />
 
@@ -59,16 +61,24 @@ http://127.0.0.1:8000/admin
 <img width="1546" height="228" alt="image" src="https://github.com/user-attachments/assets/d9854d72-aadf-423e-8d6e-e6a0e7cdb91a" />
 
 
-# Käyttäjän luominen
+## Käyttäjien hallinnointi
+
+Käyttäjän luominen
 
 <img width="1438" height="686" alt="image" src="https://github.com/user-attachments/assets/928e0aa5-e990-4a22-bba6-e82c9bba13cf" />
 
 
-# Testiaineiston luodut käyttäjät
+Testiaineiston luodut käyttäjät
 
 <img width="1191" height="207" alt="image" src="https://github.com/user-attachments/assets/f913890d-d059-477c-8c73-569ab2da25da" />
 
 Milla ja Heikki ovat opiskelijoita, Ville on opettaja, Tellu hallintohenkilökuntaa ja elina on superuser.
 
 
+## Varausten hallinta
 
+<img width="923" height="883" alt="image" src="https://github.com/user-attachments/assets/93a1d825-86fb-4bcf-a25b-628f0fce3c77" />
+
+Varauksen muokkaus tai poisto
+
+<img width="1887" height="672" alt="image" src="https://github.com/user-attachments/assets/af661581-ff34-4f89-bee4-364eba0efb1a" />
