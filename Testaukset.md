@@ -1,4 +1,6 @@
-# 
+# Sivujen toiminnan testaus selaimessa
+
+
 
 python manage.py check --deploy
 
