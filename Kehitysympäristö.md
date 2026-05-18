@@ -26,7 +26,7 @@ Riittää, että ympäristön luo projektiin kerran, mutta aktivointi on syytä 
 
 ## Ympäristömuuttujien tallentaminen
 
-Arkaluontoisten tietojen, kuten salasanojen, tietokantayhteyksien ja API-avaimen, tallentamiseksi on luotu `.env`-tiedosto projektin juurihakemistoon ja `settings.py`-tiedoston asetukset on määritelty lukemaan nämä muuttujat `.env`istä.
+Arkaluontoisten tietojen, kuten salasanojen, tietokantayhteyksien ja API-avainten, tallentamiseksi on luotu `.env`-tiedosto projektin juurihakemistoon ja `settings.py`-tiedoston asetukset on määritelty lukemaan nämä muuttujat `.env`istä.
 
 `.env`-tiedostoa ei koskaan viedä versionhallintaan, vaan se on lisättävä `.gitignore`-tiedoston listaukseen.
 
@@ -38,3 +38,7 @@ Arkaluontoisten tietojen, kuten salasanojen, tietokantayhteyksien ja API-avaimen
 Kehitysvaiheessa käytetään `development`-haaraa, jolloin toimintoja pystyy kokeilemaan suoraan paikallisessa selaimessa `localhost`.
 
 Tuotantoon mennessä käytössä on `main`-haara, johon on tehty tarvittavat asetusten muutokset ja huomioitu tietoturvallisuus paremmin.
+
+## Django Rest Framework
+
+Käyttöönotto tapahtuu komennolla `pip install djangorestframework`
