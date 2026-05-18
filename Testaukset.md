@@ -2,6 +2,21 @@
 
 Selaimen sivujen toiminta kuvattu repositorion sivulla Sivustojen rakenne.
 
+# API-testaus
+
+Development-haarassa suoritetut Rest Frameworkin toiminnan testaukset
+
+<img width="637" height="537" alt="image" src="https://github.com/user-attachments/assets/9f5dd067-0267-4efa-8fa2-a8a74a67da08" />
+
+<img width="660" height="959" alt="image" src="https://github.com/user-attachments/assets/74ae872b-df47-4b17-8c74-6b61188802b4" />
+
+
+Pitkän varausten listauksen jälkeen samassa näkymässä myös: 
+
+
+<img width="1177" height="575" alt="image" src="https://github.com/user-attachments/assets/b71712ad-23c4-40fc-bac8-f4c942aac4e4" />
+
+
 # Tietoturvan ja suorituskyvyn tarkistukset
 
 Terminaalin komennolla `python manage.py check --deploy` varmistetaan, että tuotantoympäristön (production) asetukset (settings) ovat kunnossa ja ettei projekti vuoda arkaluontoisia tietoja tai altistu hyökkäyksille. 
