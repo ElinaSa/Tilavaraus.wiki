@@ -43,7 +43,29 @@ Vaihtoehtoisesti arvoksi voi kirjoittaa `not DEBUG`, jolloin se ei hankaloita pa
 
 Myös tähän arvoksi voi Truen sijasta asettaa `not DEBUG`, jolloin se ei hankaloita paikallista HTTP-kehitystä.
 
+**Onko verkkoselain pakotettu käyttämään HTTPS-yhteyttä?**
 
+HSTS (HTTP Strict Transport Security) on tietoturvamekanismi, joka pakottaa selaimen käyttämään suojattua HTTPS-yhteyttä. Tämä estää salakuuntelun ja "man-in-the-middle"-hyökkäykset. HSTS estää tarpeettomat uudelleenohjaukset HTTP-versiosta HTTPS-versioon, mikä nopeuttaa sivuston avaamista.
+
+HSTS:n käyttöönotton vaatimat asetukset `settings.py`-tiedostossa:
+
+```python
+# Pakottaa HSTS-otsakkeen ja kertoo selaimelle, kuinka kauan (sekunneissa) 
+# asetusta muistetaan. Esimerkissä aika on yksi vuosi (31536000 sekuntia).
+SECURE_HSTS_SECONDS = 31536000
+
+# Määrittää, että HSTS koskee myös kaikkia mahdollisia aliverkkotunnuksia (esim. www)
+SECURE_HSTS_INCLUDE_SUBDOMAINS = True
+
+# Lisää sivustosi HSTS Preload -listalle, joka on verkkoselaimiin kovakoodattu lista.
+# Tämä suojaa myös ensimmäisellä vierailukerralla.
+SECURE_HSTS_PRELOAD = True
+
+# Ohjaa kaikki HTTP-pyynnöt automaattisesti HTTPS:ksi (vaatii Django SecurityMiddlewaren)
+SECURE_SSL_REDIRECT = True
+
+```
+⚠️ **Nämä asetukset voivat olla päällä vain tuotantoympäristössä (Production)! Paikallisessa kehitysympäristössä (Localhost) ne voivat estää sivuston käytön kehityksen aikana.**
 
 
 python manage.py collectstatic
