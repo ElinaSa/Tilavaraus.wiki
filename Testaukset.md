@@ -4,7 +4,18 @@ Selaimen sivujen toiminta kuvattu repositorion sivulla Sivustojen rakenne.
 
 # Tietoturvan ja suorituskyvyn tarkistukset
 
-Terminaalin komennolla `python manage.py check --deploy` varmistetaan, että tuotantoympäristön (production) asetukset (settings) ovat kunnossa ja ettei projekti vuoda arkaluontoisia tietoja tai altistu hyökkäyksille. Komento tarkistaa seuraavat asiat:
+Terminaalin komennolla `python manage.py check --deploy` varmistetaan, että tuotantoympäristön (production) asetukset (settings) ovat kunnossa ja ettei projekti vuoda arkaluontoisia tietoja tai altistu hyökkäyksille. 
+
+**Esimerkki komennon antamista varoituksista:**
+
+```
+?: (security.W008) Your SECURE_SSL_REDIRECT setting is not set to True. Unless your site should be available over both SSL and non-SSL connections, you may want to either set this setting True or configure a load balancer or reverse-proxy server to redirect all connections to HTTPS.
+?: (security.W009) Your SECRET_KEY has less than 50 characters, less than 5 unique characters, or it's prefixed with 'django-insecure-' indicating that it was generated automatically by Django. Please generate a long and random value, otherwise many of Django's security-critical features will be vulnerable to attack.
+?: (security.W012) SESSION_COOKIE_SECURE is not set to True. Using a secure-only session cookie makes it more difficult for network traffic sniffers to hijack user sessions.
+?: (security.W016) You have 'django.middleware.csrf.CsrfViewMiddleware' in your MIDDLEWARE, but you have not set CSRF_COOKIE_SECURE to True. Using a secure-only CSRF cookie makes it more difficult for network traffic sniffers to steal the CSRF token.
+
+System check identified 5 issues (0 silenced).
+```
 
 ## Tietoturva ja salaiset tiedot
 
@@ -15,8 +26,22 @@ Tuotantoon mennessä Debugin on oltava `.env`-tiedostossa `false`. `Settings.py`
 ****Onko `SECRET_KEY` asianmukaisesti suojattu?****
 
 Avain ei saa olla liian heikko eli liian lyhyt tai liian yksinkertainen. Myöskään se ei saisi alkaa `django-insecure-`, sillä se osoittaa että Django on luonut sen automaattisesti. Avaimen tulisi olla pitkä ja satunnainen arvo, mielellään vähintään 50 merkkiä ja ainakin 5 yksilöllistä merkkiä.
+
 ## Evästeet ja HTTPS
+
 ****Onko evästeiden suojaus otettu käyttöön?****
+
+Suojatun istuntoevästeen käyttö vaikeuttaa verkkoliikenteen nuuskijoiden tekemää käyttäjäistuntojen kaappaamista. `SESSION_COOKIE_SECURE` on asetettava arvoon `True`. Istuntocookie lähetetään vain HTTPS-yhteydessä. 
+
+Vaihtoehtoisesti arvoksi voi kirjoittaa `not DEBUG`, jolloin se ei hankaloita paikallista HTTP-kehitystä.
+
+**Onko lomakkeiden ja muiden lähettävien pyyntöjen suojaus kunnossa?**
+
+`django.middleware.csrf.CsrfViewMiddleware` -tietoturvaohjelmisto suojaa verkkosovellusta `CSRF` (Cross-Site Request Forgery) -hyökkäyksiltä ja varmistaa  että lähetettävät pyynnöt ovat käyttäjän omalta sivustolta eivätkä ulkopuoliselta huijaussivustolta. Jotta suojausta voi käyttää, on asetettava `CSRF_COOKIE_SECURE`n arvoksi `True`.
+
+Myös tähän arvoksi voi Truen sijasta asettaa `not DEBUG`, jolloin se ei hankaloita paikallista HTTP-kehitystä.
+
+
 
 
 python manage.py collectstatic
