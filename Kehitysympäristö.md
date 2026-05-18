@@ -30,4 +30,9 @@ Arkaluontoisten tietojen, kuten salasanojen, tietokantayhteyksien ja API-avaimen
 
 `.env`-tiedostoa ei koskaan viedä versionhallintaan, vaan se on lisättävä `.gitignore`-tiedoston listaukseen.
 
+## Versionhallinta
+
+- GitHub
+- GitHub Desktop
+
 
