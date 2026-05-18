@@ -65,7 +65,7 @@ SECURE_HSTS_PRELOAD = True
 SECURE_SSL_REDIRECT = True
 
 ```
-⚠️ **Ylläolevat asetukset voivat olla päällä vain tuotantoympäristössä (Production)! Paikallisessa kehitysympäristössä (Localhost) ne voivat estää sivuston käytön kehityksen aikana.**
+⚠️ Ylläolevat asetukset voivat olla päällä vain tuotantoympäristössä (Production)! Paikallisessa kehitysympäristössä (Localhost) ne voivat estää sivuston käytön kehityksen aikana.
 
 Kehitysvaiheessa suositeltu asetus on:
 ```Python
