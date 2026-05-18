@@ -94,7 +94,7 @@ Varauksen muokkaus tai poisto
 # Kehitettävää ja korjattavaa
 
 ## Estettävä varauksen tekeminen menneelle ajankohdalle 
-Käyttäjä Heikki tekee 18.5.2026 klo 13:15 varausta samalle päivällä jo menneeseen ajankohtaan ja se onnistuu.
+18.5.2026 klo 13.15 Heikki tekee onnistuneesti samalle päivällä jo menneeseen ajankohtaan.
 <img width="1068" height="336" alt="image" src="https://github.com/user-attachments/assets/8c5ffa0f-e51f-428c-adaa-a11c4a91ec13" />
 
 
