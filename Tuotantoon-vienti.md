@@ -8,3 +8,6 @@ Mahdollisia virheitä:
 * static-polut väärin
 * WhiteNoise väärin asetettu
 
+# Asetusten tarkistus
+
+Terminaalin komennolla `python manage.py check --deploy` varmistetaan, että tuotantoympäristön (production) asetukset (settings) ovat kunnossa ja ettei projekti vuoda arkaluontoisia tietoja tai altistu hyökkäyksille. Asetuksista tarkemmin repositorion osiossa Testaukset.
