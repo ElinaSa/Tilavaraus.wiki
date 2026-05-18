@@ -35,4 +35,6 @@ Arkaluontoisten tietojen, kuten salasanojen, tietokantayhteyksien ja API-avaimen
 - GitHub
 - GitHub Desktop
 
+Kehitysvaiheessa käytetään `development`-haaraa, jolloin toimintoja pystyy kokeilemaan suoraan paikallisessa selaimessa `localhost`.
 
+Tuotantoon mennessä käytössä on `main`-haara, johon on tehty tarvittavat asetusten muutokset ja huomioitu tietoturvallisuus paremmin.
