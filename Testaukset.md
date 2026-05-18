@@ -4,7 +4,9 @@ Selaimen sivujen toiminta kuvattu repositorion sivulla Sivustojen rakenne.
 
 # API-testaus
 
-Development-haarassa suoritetut Rest Frameworkin toiminnan testaukset
+## Kehitysvaiheen API-testaus selaimessa 
+
+Development-haarassa suoritetut Rest Frameworkin toiminnan testaukset selaimessa
 
 <img width="637" height="537" alt="image" src="https://github.com/user-attachments/assets/9f5dd067-0267-4efa-8fa2-a8a74a67da08" />
 
