@@ -47,7 +47,7 @@ Myös tähän arvoksi voi Truen sijasta asettaa `not DEBUG`, jolloin se ei hanka
 
 HSTS (HTTP Strict Transport Security) on tietoturvamekanismi, joka pakottaa selaimen käyttämään suojattua HTTPS-yhteyttä. Tämä estää salakuuntelun ja "man-in-the-middle"-hyökkäykset. HSTS estää tarpeettomat uudelleenohjaukset HTTP-versiosta HTTPS-versioon, mikä nopeuttaa sivuston avaamista.
 
-HSTS:n käyttöönotton vaatimat asetukset `settings.py`-tiedostossa:
+HSTS:n käyttöönoton vaatimat asetukset `settings.py`-tiedostossa:
 
 ```python
 # Pakottaa HSTS-otsakkeen ja kertoo selaimelle, kuinka kauan (sekunneissa) 
