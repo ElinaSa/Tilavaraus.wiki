@@ -1,7 +1,11 @@
-<img width="516" height="205" alt="image" src="https://github.com/user-attachments/assets/3030854e-8e66-467c-823e-afbcd7594010" />
-<img width="851" height="708" alt="image" src="https://github.com/user-attachments/assets/bb36cc26-828f-4a22-9e4b-3840f06be948" />
-
 # Kehitysympäristön määrittely
+
+
+[Visual Studio Coden asennus](https://code.visualstudio.com/)
+
+[Python extensions-plugin Visual Studio Codeen](https://marketplace.visualstudio.com/items?itemName=ms-python.python) 
+
+[Pythonin asennus ](https://www.python.org/downloads/)
 
 ## Django-projektin käynnistys
 
