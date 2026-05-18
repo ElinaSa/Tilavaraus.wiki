@@ -89,3 +89,12 @@ Milla ja Heikki ovat opiskelijoita, Ville on opettaja, Tellu hallintohenkilökun
 Varauksen muokkaus tai poisto
 
 <img width="1119" height="642" alt="image" src="https://github.com/user-attachments/assets/60d14524-9adf-417d-b7ff-645ec07c4141" />
+
+
+# Kehitettävää ja korjattavaa
+
+## Estettävä varauksen tekeminen menneelle ajankohdalle 
+Käyttäjä Heikki tekee 18.5.2026 klo 13:15 varausta samalle päivällä jo menneeseen ajankohtaan ja se onnistuu.
+<img width="1068" height="336" alt="image" src="https://github.com/user-attachments/assets/8c5ffa0f-e51f-428c-adaa-a11c4a91ec13" />
+
+
