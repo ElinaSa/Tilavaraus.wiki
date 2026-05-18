@@ -24,6 +24,13 @@
 
 <img width="816" height="535" alt="image" src="https://github.com/user-attachments/assets/1800e83b-8711-4bbd-882c-175ff559c1b4" />
 
+## Virheilmoitukset
+
+### Tila on jo varattu 
+
+Esimerkissä Ville on tehnyt varauksen ajalle 18.5.2026 klo 16.00-17.30 ja nyt Heikki yrittää varata samaa aikaa.
+
+<img width="1353" height="397" alt="image" src="https://github.com/user-attachments/assets/a7d0273d-71bc-4496-8527-c60506d70a91" />
 
 # Admin
 
