@@ -1,14 +1,17 @@
-# Sivujen toiminnan testaus selaimessa
+# Kehitysvaiheet toimintatestit
+
+## Sivujen toiminnan testaus selaimessa
 
 Selaimen sivujen toiminta kuvattu repositorion sivulla Sivustojen rakenne.
 
-# API-testaus
 
-## Kehitysvaiheen API-testaus selaimessa 
+## API-testaus: REST Frameworkin toiminta selaimessa 
 
-Development-haarassa suoritetut Rest Frameworkin toiminnan testaukset selaimessa
+****Varattavien tilojen listaus****
 
 <img width="637" height="537" alt="image" src="https://github.com/user-attachments/assets/9f5dd067-0267-4efa-8fa2-a8a74a67da08" />
+
+****Varausten listaus****
 
 <img width="660" height="959" alt="image" src="https://github.com/user-attachments/assets/74ae872b-df47-4b17-8c74-6b61188802b4" />
 
@@ -17,6 +20,10 @@ Pitkän varausten listauksen jälkeen samassa näkymässä myös:
 
 
 <img width="1177" height="575" alt="image" src="https://github.com/user-attachments/assets/b71712ad-23c4-40fc-bac8-f4c942aac4e4" />
+
+****Tietyn varauksen tiedot****
+
+<img width="1313" height="899" alt="image" src="https://github.com/user-attachments/assets/d4096bdc-3eb7-4b0f-b8bb-d7aa73b79fbf" />
 
 
 # Tietoturvan ja suorituskyvyn tarkistukset
