@@ -52,9 +52,9 @@ Djangon oma kehityspalvelin ei sovi tuotantoon. `gunicorn`
 
 `settings.py`-tiedoston ja `.env`-tiedoston ALLOWED_HOSTS on päivitettävä lisäämällä listaan Render-osoite.
 
-Tuotannossa on oltava `DEBUG = False`.
+Tuotannossa on oltava `.env`-tiedostossa `DEBUG = False`.
 
-Asetetaan Renderin tietokanta lukemaan ympäristömuuttujaa, tämä vaatii `dj-database-url`-paketin.
+Ylläpidon ja tietoturvan helpottamiseksi tietokantayhteydet on suositeltavaa määritellä `dj-database-url`-kirjaston avulla, jolloin tietokannan tietoja ei määritellä manuaalisesti settings.py-tiedostossa DATABASES-sanakirjassa vaan ne luetaan yhdellä ympäristömuuttujalla esimerkiksi `DATABASE_URL`.
 
 ## Asetusten tarkistus
 
