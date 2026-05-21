@@ -54,7 +54,27 @@ Djangon oma kehityspalvelin ei sovi tuotantoon. `gunicorn`
 
 Tuotannossa on oltava `.env`-tiedostossa `DEBUG = False`.
 
-Ylläpidon ja tietoturvan helpottamiseksi tietokantayhteydet on suositeltavaa määritellä `dj-database-url`-kirjaston avulla, jolloin tietokannan tietoja ei määritellä manuaalisesti settings.py-tiedostossa DATABASES-sanakirjassa vaan ne luetaan yhdellä ympäristömuuttujalla esimerkiksi `DATABASE_URL`.
+## Ympäristomuuttujat
+
+Tietoturvan takia on välttämätöntä, että tietokantayhteydet luetaan ympäristömuuttujista, eivätkä ole suoraan luettavissa `settings.py`-tiedostossa.
+
+Apuna voi käyttää `dj_database_url` kirjastoa, jolloin tiedot on kirjattuna yhteen ympäristömuuttujaan esim. `DATABASE_URL`.
+
+Tässä projektissa tietokannan tiedot on tallennettu omina ympäristömuuttujinaan `.env`-tiedostoon ja `settings.py`-tiedostossa ne on määritelty `DATABASES`-sanakirjana hakemaan tiedot `.env`istä.
+```python
+DATABASES = {
+    'default': {
+       
+        'ENGINE': os.getenv('DB_ENGINE'),
+        'NAME' : os.getenv('DB_NAME'),
+        'USER' : os.getenv('DB_USER'),
+        'PASSWORD' : os.getenv('DB_PASSWORD'),
+        'HOST' : os.getenv('DB_HOST'),
+        'PORT' : os.getenv('DB_PORT'), 
+    }
+}
+```
+
 
 ## Asetusten tarkistus
 
