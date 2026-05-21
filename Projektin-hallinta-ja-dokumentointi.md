@@ -55,9 +55,10 @@ python-dotenv==1.2.1
 whitenoise==6.12.0
 
 ```
+## Sisäinen dokumentaatio
+Tässä projektissa sisäiseen dokumentaatioon on käytetty ainoastaan kommentointia. Hyviä tapoja dokumentointiin olisivat myös Pythonin `docstrings` koodissa ja Djangon `help_text` lomakkeissa.
+
 
 # Työkalut 
 Työn seurannan apuna ovat `GitHub`in `Issues` ja `Visual Studio Code`n laajennus `Todo Tree`.
 
-# Sisäinen dokumentaatio
-Tässä projektissa sisäiseen dokumentaatioon on käytetty ainoastaan kommentointia. Hyviä tapoja dokumentointiin olisivat myös Pythonin `docstrings` koodissa ja Djangon `help_text` lomakkeissa.
