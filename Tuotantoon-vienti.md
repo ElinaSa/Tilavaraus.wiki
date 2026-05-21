@@ -48,6 +48,14 @@ Djangon oma kehityspalvelin ei sovi tuotantoon. `gunicorn`
 ## Käynnistyskomento (Start Command)
 `gunicorn tilavaraus.wsgi:application`
 
+## Asetusten päivitys
+
+`settings.py`-tiedoston ja `.env`-tiedoston ALLOWED_HOSTS on päivitettävä lisäämällä listaan Render-osoite.
+
+Tuotannossa on oltava `DEBUG = False`.
+
+Asetetaan Renderin tietokanta lukemaan ympäristömuuttujaa, tämä vaatii `dj-database-url`-paketin.
+
 ## Asetusten tarkistus
 
 Terminaalin komennolla `python manage.py check --deploy` varmistetaan, että tuotantoympäristön (production) asetukset (settings) ovat kunnossa ja ettei projekti vuoda arkaluontoisia tietoja tai altistu hyökkäyksille. Asetuksista tarkemmin repositorion osiossa Testaukset.
