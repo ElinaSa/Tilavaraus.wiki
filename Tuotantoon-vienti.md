@@ -30,9 +30,9 @@ Linux-ympäristössä skriptille on annettava suoritusoikeudet, jotta Render voi
 
 Windows-ympäristössä komentoa ei voi tuollaisenaan ajaa, mutta Git huomaa oikeudet kun commit ja push on tehtynä.
 
-(build.sh ei kuitenkaan ole välttämätön, jos manuaalisesti luodut staattiset tiedostot pushataan suoraan Git-repositorioon ja tietokantamigraatiot ajetaan Renderin hallintapaneelin Shell-välilehdeltä käsin heti julkaisun jälkeen ja aina tietokantarakenteen muuttuessa.)
+Build.sh-tiedosto ei kuitenkaan ole välttämätön, jos manuaalisesti luodut staattiset tiedostot pushataan suoraan Git-repositorioon ja tietokantamigraatiot ajetaan Renderin hallintapaneelin Shell-välilehdeltä käsin heti julkaisun jälkeen ja aina tietokantarakenteen muuttuessa.
  
-### manuaalisesti 
+### Staattiset tiedostot manuaalisesti 
 
 Komento `python manage.py collectstatic` luo uuden `staticfiles`-kansion ja kopioi tähän yhteen keskitettyyn kansioon kaikki eri sovelluskansioissa olevat Django-projektin staattiset tiedostot, kuten SCC-tyylit, JavaScript-tiedostot ja kuvat. 
 
@@ -42,7 +42,12 @@ Mahdollisia virheitä:
 * static-polut väärin
 * WhiteNoise väärin asetettu
 
-## Start Command
+## WSGI-palvelin
+Djangon oma kehityspalvelin ei sovi tuotantoon. `gunicorn`
+
+## Käynnistyskomento (Start Command)
+`gunicorn tilavaraus.wsgi:application`
+
 ## Asetusten tarkistus
 
 Terminaalin komennolla `python manage.py check --deploy` varmistetaan, että tuotantoympäristön (production) asetukset (settings) ovat kunnossa ja ettei projekti vuoda arkaluontoisia tietoja tai altistu hyökkäyksille. Asetuksista tarkemmin repositorion osiossa Testaukset.
