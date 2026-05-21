@@ -1,6 +1,6 @@
 # Lista asennettavista kirjastoista
 
-Render-alusta vaatii Django-projektilta tiedoston `requirements.txt`.
+Render-alusta vaatii Django-projektilta `requirements.txt`-tiedoston. Tiedosto asennetaan ja päivitetään komennolla `python -m pip freeze > requirements.txt`.
 
 # Staattiset tiedostot
 
