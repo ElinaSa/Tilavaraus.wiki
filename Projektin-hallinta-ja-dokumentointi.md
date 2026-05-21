@@ -1,6 +1,3 @@
-<img width="872" height="230" alt="image" src="https://github.com/user-attachments/assets/35625c66-7423-49d4-91c0-33aa48080436" />
-<img width="821" height="248" alt="image" src="https://github.com/user-attachments/assets/ff7f7fb1-bc4a-4f25-9a0b-ea3dbc639723" />
-
 # Versionhallinta
 - GitHub
 - GitHub Desktop
@@ -62,3 +59,5 @@ whitenoise==6.12.0
 # Työkalut 
 Työn seurannan apuna ovat `GitHub`in `Issues` ja `Visual Studio Code`n laajennus `Todo Tree`.
 
+# Sisäinen dokumentaatio
+Tässä projektissa sisäiseen dokumentaatioon on käytetty ainoastaan kommentointia. Hyviä tapoja dokumentointiin olisivat myös Pythonin `docstrings` koodissa ja Djangon `help_text` lomakkeissa.
