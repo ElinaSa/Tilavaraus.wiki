@@ -32,6 +32,13 @@ Esimerkissä Ville on tehnyt varauksen ajalle 18.5.2026 klo 16.00-17.30 ja nyt H
 
 <img width="1353" height="397" alt="image" src="https://github.com/user-attachments/assets/a7d0273d-71bc-4496-8527-c60506d70a91" />
 
+### Mennyt ajankohta
+
+Esimerkissä elina on järjestelmässä klo 11.24 ja yrittää tehdä varausta samalle päivälle klo 10.00-11.30 eli jo menneeseen aikaan.
+
+<img width="875" height="383" alt="image" src="https://github.com/user-attachments/assets/9ea85a06-dcd7-499c-b9f1-be39413823fa" />
+
+
 # Admin
 
 Hallintajärjestelmä on Djangoon sisäänrakennettu ominaisuuus.
