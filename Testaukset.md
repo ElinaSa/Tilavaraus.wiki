@@ -101,3 +101,5 @@ SECURE_HSTS_SECONDS = 0 if DEBUG else 31536000
 python manage.py collectstatic
 
 gunicorn tilavaraus.wsgi:application
+
+Testaus Postmanilla tai Djangon sisäisillä työkaluilla
