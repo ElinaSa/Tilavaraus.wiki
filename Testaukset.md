@@ -1,4 +1,4 @@
-# Kehitysvaiheet toimintatestit
+# Kehitysvaiheen toimintatestit
 
 ## Sivujen toiminnan testaus selaimessa
 
