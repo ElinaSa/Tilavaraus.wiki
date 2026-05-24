@@ -96,3 +96,5 @@ Tämän projektin ympäristömuuttujat ovat olleet omina erillisinä riveinään
 `.env`iin luodaan uusi ympäristömuuttuja `DATABASE_URL`, johon tallennetaan **Renderin PostgreSQL-tietokannan tiedot** muodossa `postgresql://KÄYTTÄJÄ:SALASANA@HOST:PORTTI/TIETOKANTA`. Helpoiten tiedot saa oikein kopioimalla Renderin tarjoaman `External Database URL`in suoraan ympäristömuuttujaan nimeltään `DATABASE_URL`. 
 
 Renderin Web Serviceen  luodaan Environment Variable `DATABASE_URL`, johon kopioidaan Renderin PostgreSQLin Connectionsista `Internal Database URL`, joka on tarkoitettu Renderin sisäiseen käyttöön.
+
+⚠️ Tarkista, että kopioiduissa sisällöissä on mukana myös portti esim. 5432.
