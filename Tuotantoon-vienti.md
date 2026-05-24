@@ -88,6 +88,11 @@ Pienissä projekteissa, kuten tämä, yaml-tiedoston tekeminen ei kuitenkaan ole
 
 # Renderin käyttöönotto
 
-Render Dashboardissa luodaan uusi web service, joka liitetään käyttämään projektin GitHubiin tallennettua koodia.
+Render Dashboardissa luodaan uusi `web service`, joka liitetään käyttämään projektin GitHubiin tallennettua koodia.
+Render Dashboardissa luodaan luodaan myös tietokanta, jota web service tulee käyttämään.
 
-`.env`iin luodaan uusi ympäristömuuttuja `DATABASE_URL`, johon tallennetaan **Renderin PostgreSQL-tietokannan tiedot** muodossa `postgresql://KÄYTTÄJÄ:SALASANA@HOST:PORTTI/TIETOKANTA`. Helpoiten tiedot saa oikein kopioimalla Renderin tarjoaman `External Database URL`in suoraan ympäristömuuttujaan nimeltään `DATABASE_URL`.
+Tämän projektin ympäristömuuttujat ovat olleet omina erillisinä riveinään, mutta nyt otetaan käyttöön kirjasto `dj_database_url`, jonka avulla saadaan tarvittavat ympäristömuuttujat niputettua yhdistelyn helpottamiseksi. 
+
+`.env`iin luodaan uusi ympäristömuuttuja `DATABASE_URL`, johon tallennetaan **Renderin PostgreSQL-tietokannan tiedot** muodossa `postgresql://KÄYTTÄJÄ:SALASANA@HOST:PORTTI/TIETOKANTA`. Helpoiten tiedot saa oikein kopioimalla Renderin tarjoaman `External Database URL`in suoraan ympäristömuuttujaan nimeltään `DATABASE_URL`. 
+
+Renderin Web Serviceen  luodaan Environment Variable `DATABASE_URL`, johon kopioidaan Renderin PostgreSQLin Connectionsista `Internal Database URL`, joka on tarkoitettu Renderin sisäiseen käyttöön.
