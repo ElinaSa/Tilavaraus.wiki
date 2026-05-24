@@ -86,3 +86,8 @@ Hyvä tapa viedä asetukset ja ympäristömuuttujat Renderiin on luoda `render.y
 
 Pienissä projekteissa, kuten tämä, yaml-tiedoston tekeminen ei kuitenkaan ole välttämätöntä, sillä tarvittavat tiedot saa helposti syötettyä suoraan Render Dashboardissa. 
 
+# Renderin käyttöönotto
+
+Render Dashboardissa luodaan uusi web service, joka liitetään käyttämään projektin GitHubiin tallennettua koodia.
+
+`.env`iin luodaan uusi ympäristömuuttuja `DATABASE_URL`, johon tallennetaan **Renderin PostgreSQL-tietokannan tiedot** muodossa `postgresql://KÄYTTÄJÄ:SALASANA@HOST:PORTTI/TIETOKANTA`
