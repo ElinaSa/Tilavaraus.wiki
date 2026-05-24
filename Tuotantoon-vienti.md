@@ -60,7 +60,7 @@ Tietoturvan takia on välttämätöntä, että tietokantayhteydet luetaan ympär
 
 Apuna voi käyttää `dj_database_url` kirjastoa, jolloin tiedot on kirjattuna yhteen ympäristömuuttujaan esim. `DATABASE_URL`.
 
-Tässä projektissa tietokannan tiedot on tallennettu omina ympäristömuuttujinaan `.env`-tiedostoon ja `settings.py`-tiedostossa ne on määritelty `DATABASES`-sanakirjana hakemaan tiedot `.env`istä.
+Tässä projektissa  on alunperin tietokannan tiedot olleet tallennettuina omina ympäristömuuttujinaan `.env`-tiedostoon ja `settings.py`-tiedostossa ne on määritelty `DATABASES`-sanakirjana hakemaan tiedot `.env`istä.
 ```python
 DATABASES = {
     'default': {
@@ -74,7 +74,7 @@ DATABASES = {
     }
 }
 ```
-
+`.env`iin luodaan uusi ympäristömuuttuja `DATABASE_URL`, johon tallennetaan **Renderin PostgreSQL-tietokannan tiedot** muodossa `postgresql://KÄYTTÄJÄ:SALASANA@HOST:PORTTI/TIETOKANTA`
 
 ## Asetusten tarkistus
 
