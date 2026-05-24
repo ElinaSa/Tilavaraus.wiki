@@ -88,13 +88,19 @@ Pienissä projekteissa, kuten tämä, yaml-tiedoston tekeminen ei kuitenkaan ole
 
 # Renderin käyttöönotto
 
-Render Dashboardissa luodaan uusi `web service`, joka liitetään käyttämään projektin GitHubiin tallennettua koodia.
-Render Dashboardissa luodaan luodaan myös tietokanta, jota web service tulee käyttämään.
+Render Dashboardissa luodaan uusi projekti, johon luodaan uusi `web service`, joka liitetään käyttämään projektin GitHubiin tallennettua koodia.
+Renderin projektiin luodaan luodaan myös tietokanta, jota web service tulee käyttämään.
 
-Tämän projektin ympäristömuuttujat ovat olleet omina erillisinä riveinään, mutta nyt otetaan käyttöön kirjasto `dj_database_url`, jonka avulla saadaan tarvittavat ympäristömuuttujat niputettua yhdistelyn helpottamiseksi. 
-
+Tämän projektin ympäristömuuttujat ovat olleet omina erillisinä riveinään, mutta nyt otetaan käyttöön kirjasto `dj_database_url`, jonka avulla saadaan tarvittavat ympäristömuuttujat niputettua yhteyksien luomisen helpottamiseksi. Kirjasto asennetaan Visual Studio Coden terminaalissa komennolla `pip install 
 `.env`iin luodaan uusi ympäristömuuttuja `DATABASE_URL`, johon tallennetaan **Renderin PostgreSQL-tietokannan tiedot** muodossa `postgresql://KÄYTTÄJÄ:SALASANA@HOST:PORTTI/TIETOKANTA`. Helpoiten tiedot saa oikein kopioimalla Renderin tarjoaman `External Database URL`in suoraan ympäristömuuttujaan nimeltään `DATABASE_URL`. 
 
 Renderin Web Serviceen  luodaan Environment Variable `DATABASE_URL`, johon kopioidaan Renderin PostgreSQLin Connectionsista `Internal Database URL`, joka on tarkoitettu Renderin sisäiseen käyttöön.
 
-⚠️ Tarkista, että kopioiduissa sisällöissä on mukana myös portti esim. 5432.
+Kun kaikki asetukset ovat kohdallaan, Renderin Web Services lataa projektin 
+<img width="520" height="118" alt="image" src="https://github.com/user-attachments/assets/f711766f-f292-4c09-b0dc-8eb422dc841a" />
+
+
+ja lopulta kertoo, että palvelu on käytössä
+<img width="197" height="21" alt="image" src="https://github.com/user-attachments/assets/1fd03f59-2a1b-4c77-83e1-678b20e7f135" />
+
+
