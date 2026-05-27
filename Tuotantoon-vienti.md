@@ -46,7 +46,8 @@ Mahdollisia virheitä:
 Djangon oma kehityspalvelin ei sovi tuotantoon. `gunicorn`
 
 ## Käynnistyskomento (Start Command)
-`gunicorn tilavaraus.wsgi:application`
+`gunicorn tilavaraus.wsgi:application` ei toimi Windowsilla, tämä kirjataan vain Renderiin käynnistyskomennoksi.
+Windows-ympäristössä Visual Studio Coden terminaalissa käytetään edelleen komentoa `python manage.py runserver`.
 
 ## Asetusten päivitys
 
@@ -60,7 +61,7 @@ Tietoturvan takia on välttämätöntä, että tietokantayhteydet luetaan ympär
 
 Apuna voi käyttää `dj_database_url` kirjastoa, jolloin tiedot on kirjattuna yhteen ympäristömuuttujaan esim. `DATABASE_URL`.
 
-Tässä projektissa  on alunperin tietokannan tiedot olleet tallennettuina omina ympäristömuuttujinaan `.env`-tiedostoon ja `settings.py`-tiedostossa ne on määritelty `DATABASES`-sanakirjana hakemaan tiedot `.env`istä.
+Tässä projektissa tietokannan tiedot on tallennettu omina ympäristömuuttujinaan `.env`-tiedostoon ja `settings.py`-tiedostossa ne on määritelty `DATABASES`-sanakirjana hakemaan tiedot `.env`istä.
 ```python
 DATABASES = {
     'default': {
@@ -74,7 +75,7 @@ DATABASES = {
     }
 }
 ```
-`.env`iin luodaan uusi ympäristömuuttuja `DATABASE_URL`, johon tallennetaan **Renderin PostgreSQL-tietokannan tiedot** muodossa `postgresql://KÄYTTÄJÄ:SALASANA@HOST:PORTTI/TIETOKANTA`
+Ohjelmakoodin ympäristömuuttujat päivitetään Renderin tietokannan luonnin jälkeen vastaamaan sen antamia tietoja.
 
 ## Asetusten tarkistus
 
@@ -88,19 +89,9 @@ Pienissä projekteissa, kuten tämä, yaml-tiedoston tekeminen ei kuitenkaan ole
 
 # Renderin käyttöönotto
 
-Render Dashboardissa luodaan uusi projekti, johon luodaan uusi `web service`, joka liitetään käyttämään projektin GitHubiin tallennettua koodia.
-Renderin projektiin luodaan luodaan myös tietokanta, jota web service tulee käyttämään.
+Render on pilvipalvelu, jonne ohjelmoijat voivat viedä sovelluksensa ja verkkosivunsa julkaistavaksi.
+[Render Dashboard](https://render.com/docs/render-dashboard) on verkkokäyttöliittymä, jonka avulla hallitaan [Render](https://render.com/)-pilvipalvelualustan resursseja.
 
-Tämän projektin ympäristömuuttujat ovat olleet omina erillisinä riveinään, mutta nyt otetaan käyttöön kirjasto `dj_database_url`, jonka avulla saadaan tarvittavat ympäristömuuttujat niputettua yhteyksien luomisen helpottamiseksi. Kirjasto asennetaan Visual Studio Coden terminaalissa komennolla `pip install 
-`.env`iin luodaan uusi ympäristömuuttuja `DATABASE_URL`, johon tallennetaan **Renderin PostgreSQL-tietokannan tiedot** muodossa `postgresql://KÄYTTÄJÄ:SALASANA@HOST:PORTTI/TIETOKANTA`. Helpoiten tiedot saa oikein kopioimalla Renderin tarjoaman `External Database URL`in suoraan ympäristömuuttujaan nimeltään `DATABASE_URL`. 
-
-Renderin Web Serviceen  luodaan Environment Variable `DATABASE_URL`, johon kopioidaan Renderin PostgreSQLin Connectionsista `Internal Database URL`, joka on tarkoitettu Renderin sisäiseen käyttöön.
-
-Kun kaikki asetukset ovat kohdallaan, Renderin Web Services lataa projektin 
-<img width="520" height="118" alt="image" src="https://github.com/user-attachments/assets/f711766f-f292-4c09-b0dc-8eb422dc841a" />
-
-
-ja lopulta kertoo, että palvelu on käytössä
-<img width="197" height="21" alt="image" src="https://github.com/user-attachments/assets/1fd03f59-2a1b-4c77-83e1-678b20e7f135" />
-
-
+Renderiin kirjautumisen jälkeen siellä on 
+luotava projekti
+luotava uusi tietokanta ja kopioitava Renderin tietokannalle antamat asetukset sekä projektin että ohjelmakoodin ympäristömuuttujiin.
