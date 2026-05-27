@@ -2,6 +2,11 @@
 - GitHub
 - GitHub Desktop
 
+# API
+Ohjelmointirajapintana on käytössä Djangon REST Framework.
+ 
+Framework on asennettu syöttämällä VS Coden terminaaliin komento `pip install djangorestframework`, minkä jälkeen `settings.py`-tiedoston `INSTALLED_APPS`-osioon on lisätty `rest_framework`.
+
 # Dokumentaatio
 - GitHub Wiki-sivut
 - README.md projektin tärkeimmille ohjeille
@@ -55,6 +60,8 @@ python-dotenv==1.2.1
 whitenoise==6.12.0
 
 ```
+
+
 ## Sisäinen dokumentaatio
 Tässä projektissa sisäiseen dokumentaatioon on käytetty ainoastaan kommentointia. Hyviä tapoja dokumentointiin olisivat myös Pythonin `docstrings` koodissa ja Djangon `help_text` lomakkeissa.
 
